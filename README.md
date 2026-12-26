@@ -1,8 +1,8 @@
 # Pancakes in One Line
 
 ![make.fun](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08.svg)
-![submissions](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08/submissions.svg)
-![score](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08/score.svg)
+![Rank](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08/rayarvan77/one-line-pancakes-6ab0ba08/rank.svg)
+![Reward](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08/rayarvan77/one-line-pancakes-6ab0ba08/reward.svg)
 
 Built for the pancake bounty on [make.fun](https://make.fun) —
 see https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08
